@@ -1,6 +1,8 @@
 # Roblox skills bundle
 
-Nine Roblox skills for Claude Code in one repo: characters, datastores, luau, luau-core, networking, physics, simulator-economy, studio-workflow, ui.
+Ten Roblox skills for Claude Code in one repo: characters, datastores, luau, luau-core, networking, physics, promo-videos, simulator-economy, studio-workflow, ui.
+
+`roblox-promo-videos` makes "In This Town" style vertical promo Shorts/Reels by filming the real game in Roblox Studio (Studio MCP), adding an ElevenLabs voiceover, and editing captions and an end card in Remotion. Its `template/` folder holds the Remotion editor and the Studio filming helper. Needs ffmpeg, Node and Google Chrome.
 
 Install on a new PC:
 

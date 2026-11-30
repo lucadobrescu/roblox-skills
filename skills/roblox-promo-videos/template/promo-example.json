@@ -1,0 +1,8 @@
+{ "pitch": 1.18, "endCardSeconds": 2.8, "lines": [
+  { "text": "In this town, everyone slurps the sea for treasure.", "clips": [{ "file": "l0_slurpwide", "from": 0.3 }] },
+  { "text": "Seashells. Rubber ducks. Soggy boots.", "clips": [{ "file": "r3_lootpile", "from": 0.5 }] },
+  { "text": "But when the sea gets low, everyone gives up.", "clips": [{ "file": "o1_drainlow", "from": 0.8 }] },
+  { "text": "Not me. I kept slurping.", "clips": [{ "file": "g3_closeup", "from": 0.2 }] },
+  { "text": "And I found a Golden Pearl.", "hold": 0.3, "clips": [{ "file": "g5_pearl", "from": 0.2 }] },
+  { "text": "Worth five hundred bucks! Keep slurping in Slurp the Sea!", "badge": "$500", "clips": [{ "file": "g5_pearl", "endAt": 3.4, "rate": 0.6 }] }
+] }
